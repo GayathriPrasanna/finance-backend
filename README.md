@@ -1,3 +1,9 @@
+## Live API
+Base URL: https://finance-backend-gray-six.vercel.app
+
+Health Check: https://finance-backend-gray-six.vercel.app/health
+
+
 # Finance Data Processing and Access Control Backend
 
 A clean, well-structured REST API for a finance dashboard system with role-based access control, financial record management, and aggregated analytics.
